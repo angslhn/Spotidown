@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spotidown"
+version = "1.0.0"
+description = "CLI Python untuk download audio Spotify dalam MP3 320 kbps dan Opus"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "spotdl>=4.3.0",
+]
+
+[project.scripts]
+spotidown = "app.cli:main"
+
+[tool.setuptools]
+packages = ["app"]

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+downloads/
+test-output/
+test-fail/
+test-opus/
+test-txt/
+test-playlist/
+probe/
+urls.txt
+.spotdl/
+*.spotdl
